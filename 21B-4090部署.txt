@@ -1,0 +1,6 @@
+1.在hf-mirror中下好所有安装包后，使用scp传输文件
+  scp -r  C:\xiazai\9\baidu-21B server@192.168.65.5:/home/server/project
+  报错：权重文件传到97%就停止了
+  原因：目标磁盘空间不够
+  解决方案：df -h /home 查看系统占用；显示已用100%
+  先删点文件：du -sh *可以查看当前目录下所有文件夹的内存占用情况

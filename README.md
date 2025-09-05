@@ -61,6 +61,13 @@
   # Install latest Nightly build
   python -m pip install fastdeploy-gpu -i https://www.paddlepaddle.org.cn/packages/nightly/fastdeploy-gpu-86_89/ --extra-index-url https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
 
+  * 检查环境的方法
+    import paddle
+    from paddle.jit.marker import unified
+    # Verify GPU availability
+    paddle.utils.run_check()
+
+
 4.直接运行推理代码
 python -m fastdeploy.entrypoints.openai.api_server \
   --model /home/server/project/baidu-0.3B或/home/server/project/baiduERNIE-4.5-0.3B-Base-Paddle \
